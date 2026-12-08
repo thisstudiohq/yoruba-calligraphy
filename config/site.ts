@@ -1,6 +1,9 @@
 import { THEME } from "@/lib/theme";
 
-const DEFAULT_SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://tadawa.ibrahimraimi.xyz" || "http://localhost:3000";
+const DEFAULT_SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  "https://tadawa.ibrahimraimi.xyz" ||
+  "http://localhost:3000";
 
 export function resolveSiteUrl(rawUrl?: string): string {
   const candidate = rawUrl?.trim();
